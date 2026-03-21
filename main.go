@@ -1,7 +1,7 @@
 package main
 
-import "fmt"
+import "github.com/e-mar404/ankiconv/cmd"
 
 func main() {
-	fmt.Println("need markdown file...")
+	cmd.Execute()
 }
